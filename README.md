@@ -113,16 +113,6 @@ npm run dev
 # After schema is created, set INIT_DB=false to avoid re-running schema on restart
 ```
 
-```bash dummy values for store owner creation
-INSERT INTO users (name, email, password, address, role)
-VALUES
-  ('Alice Johnson', 'alice.store@example.com', '$2b$10$Q9QfY8h9Zkz1pQk7jXwV9uYwGZfTnZkQhQk7jXwV9uYwGZfTnZk7j', '123 Market Street, New York, NY', 'store_owner'),
-  ('Bob Smith', 'bob.store@example.com', '$2b$10$7hQk7jXwV9uYwGZfTnZk7jQ9QfY8h9Zkz1pQk7jXwV9uYwGZfTnZk', '456 Commerce Ave, Los Angeles, CA', 'store_owner'),
-  ('Carla Davis', 'carla.store@example.com', '$2b$10$TnZk7jXwV9uYwGZfQ9QfY8h9Zkz1pQk7jXwV9uYwGZfTnZk7jXwV9', '789 Retail Road, Chicago, IL', 'store_owner'),
-  ('David Lee', 'david.store@example.com', '$2b$10$YwGZfTnZk7jXwV9uQ9QfY8h9Zkz1pQk7jXwV9uYwGZfTnZk7jXwV9', '321 Shop Lane, Houston, TX', 'store_owner'),
-  ('Ella Martinez', 'ella.store@example.com', '$2b$10$Zkz1pQk7jXwV9uYwGZfTnQ9QfY8h9Zk7jXwV9uYwGZfTnZk7jXwV9', '654 Boutique Blvd, Miami, FL', 'store_owner');
-```
-
 ### 3. Frontend
 
 ```bash
@@ -135,6 +125,21 @@ App opens at **http://localhost:3000**
 
 ---
 
+
+### 4. Dummy values for store owner
+
+```bash dummy values for store owner creation
+INSERT INTO users (name, email, password, address, role)
+VALUES
+  ('Alice Johnson', 'alice.store@example.com', '$2b$10$Q9QfY8h9Zkz1pQk7jXwV9uYwGZfTnZkQhQk7jXwV9uYwGZfTnZk7j', '123 Market Street, New York, NY', 'store_owner'),
+  ('Bob Smith', 'bob.store@example.com', '$2b$10$7hQk7jXwV9uYwGZfTnZk7jQ9QfY8h9Zkz1pQk7jXwV9uYwGZfTnZk', '456 Commerce Ave, Los Angeles, CA', 'store_owner'),
+  ('Carla Davis', 'carla.store@example.com', '$2b$10$TnZk7jXwV9uYwGZfQ9QfY8h9Zkz1pQk7jXwV9uYwGZfTnZk7jXwV9', '789 Retail Road, Chicago, IL', 'store_owner'),
+  ('David Lee', 'david.store@example.com', '$2b$10$YwGZfTnZk7jXwV9uQ9QfY8h9Zkz1pQk7jXwV9uYwGZfTnZk7jXwV9', '321 Shop Lane, Houston, TX', 'store_owner'),
+  ('Ella Martinez', 'ella.store@example.com', '$2b$10$Zkz1pQk7jXwV9uYwGZfTnQ9QfY8h9Zk7jXwV9uYwGZfTnZk7jXwV9', '654 Boutique Blvd, Miami, FL', 'store_owner');
+```
+
+
+---
 ## Default Login
 
 | Role  | Email | Password |
